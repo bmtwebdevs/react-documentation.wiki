@@ -3,9 +3,9 @@
 
 #Resources
 
-[https://github.com/reactjs/redux](https://github.com/reactjs/redux)
-[https://egghead.io/courses/getting-started-with-redux](https://egghead.io/courses/getting-started-with-redux)
-[http://redux.js.org/](http://redux.js.org/)
+- [https://github.com/reactjs/redux](https://github.com/reactjs/redux)
+- [https://egghead.io/courses/getting-started-with-redux](https://egghead.io/courses/getting-started-with-redux)
+- [http://redux.js.org/](http://redux.js.org/)
 
 ##What is it?
 
