@@ -1,6 +1,12 @@
 #Redux
 >Is a predictable state container for react
 
+#Resources
+
+[https://github.com/reactjs/redux](https://github.com/reactjs/redux)
+[https://egghead.io/courses/getting-started-with-redux](https://egghead.io/courses/getting-started-with-redux)
+[http://redux.js.org/](http://redux.js.org/)
+
 ##What is it?
 
 - The whole state of your app is stored in an object tree inside a single store.
