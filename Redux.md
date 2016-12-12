@@ -100,7 +100,7 @@ Things you should never do inside a reducer:
 
 A simple reducer may use the `type` property to establish which action to perform and create a new state based on the previous state. e.g.
 
-module.exports = function(state = initialState, action) {
+    module.exports = function(state = initialState, action) {
 
     let nextState = Object.assign({}, state);
     
